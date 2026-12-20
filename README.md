@@ -31,12 +31,6 @@ Rune Engine is powered by **NoteForge** for optimized note handling, which means
 - Lower CPU and memory usage on dense charts
 - More consistent framerate and fewer lag spikes
 
-### ✨ Rune Engine Additions
-- [Feature 1: short description]
-- [Feature 2: short description]
-- [Feature 3: short description]
-- [Feature 4: short description]
-
 ### 🧩 Inherited from Psych Engine
 - Full Lua scripting support
 - Mod support (weeks, songs, characters, stages)
