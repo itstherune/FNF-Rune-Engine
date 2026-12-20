@@ -96,7 +96,7 @@ Rune Engine stays compatible with the Psych Engine modding workflow. Place your 
 
 ### Rune Engine
 - **[Rune]** (Creator and main developer of Rune Engine)
-- *[Add contributors here]*
+- *Andre Nicholas JR and his ADR Engine source*
 
 ### Optimization
 - **NoteForge** (note system optimization used in Rune Engine)
